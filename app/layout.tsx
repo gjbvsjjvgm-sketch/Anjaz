@@ -10,6 +10,8 @@ export const metadata: Metadata = {
   description: 'ننجز معاملاتك الحكومية، التأشيرات، والإقامات في أسرع وقت. خدمة احترافية ومضمونة.',
 };
 
+import { ThemeProvider } from '@/components/ThemeProvider';
+
 export default function RootLayout({children}: {children: React.ReactNode}) {
   const jsonLd = {
     "@context": "https://schema.org",
@@ -47,7 +49,11 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body suppressHydrationWarning className="bg-white text-gray-900">{children}</body>
+      <body suppressHydrationWarning className="bg-white text-gray-900 dark:bg-[#0a0f1e] dark:text-gray-100">
+        <ThemeProvider>
+          {children}
+        </ThemeProvider>
+      </body>
     </html>
   );
 }

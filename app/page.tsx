@@ -6,6 +6,8 @@ import HowItWorks from '@/components/HowItWorks';
 import Testimonials from '@/components/Testimonials';
 import TrustStrip from '@/components/TrustStrip';
 import Contact from '@/components/Contact';
+import NewsFeed from '@/components/NewsFeed';
+import BackToTop from '@/components/BackToTop';
 import FloatingWA from '@/components/FloatingWA';
 import Footer from '@/components/Footer';
 import AnimatedSection from '@/components/AnimatedSection';
@@ -25,6 +27,9 @@ export default function Page() {
         <HowItWorks />
       </AnimatedSection>
       <AnimatedSection>
+        <NewsFeed />
+      </AnimatedSection>
+      <AnimatedSection>
         <Testimonials />
       </AnimatedSection>
       <TrustStrip />
@@ -32,6 +37,7 @@ export default function Page() {
         <Contact />
       </AnimatedSection>
       <FloatingWA />
+      <BackToTop />
       <Footer />
     </main>
   );

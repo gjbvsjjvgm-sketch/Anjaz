@@ -13,37 +13,37 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 bg-gray-50">
+    <section id="contact" className="py-24 bg-gray-50 dark:bg-[#0a0f1e]">
       <div className="container mx-auto px-6 max-w-7xl">
         <div className="mb-16 flex flex-col items-center text-center">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-[#1a2d5a] mb-4">تواصل معنا</h2>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-[#1a2d5a] dark:text-white mb-4">تواصل معنا</h2>
           <div className="w-24 h-1.5 bg-[#c9a227] rounded-full mb-6"></div>
-          <p className="text-xl text-gray-600 max-w-2xl">نحن هنا للإجابة على استفساراتك وتقديم أفضل الخدمات بأسرع وقت.</p>
+          <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl">نحن هنا للإجابة على استفساراتك وتقديم أفضل الخدمات بأسرع وقت.</p>
         </div>
         
-        <div className="flex flex-col lg:flex-row gap-12 bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
+        <div className="flex flex-col lg:flex-row gap-12 bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
           {/* Form */}
-          <div className="flex-1 p-10 md:p-14 border-b lg:border-b-0 lg:border-l border-gray-100">
-            <h3 className="text-2xl font-bold text-[#1a2d5a] mb-8">أرسل طلبك الآن</h3>
+          <div className="flex-1 p-10 md:p-14 border-b lg:border-b-0 lg:border-l border-gray-100 dark:border-gray-800">
+            <h3 className="text-2xl font-bold text-[#1a2d5a] dark:text-white mb-8">أرسل طلبك الآن</h3>
             {formStatus && (
-              <div className="mb-6 p-4 bg-green-50 text-green-700 rounded-xl font-medium border border-green-200">
+              <div className="mb-6 p-4 bg-green-50 dark:bg-green-900/20 text-green-700 dark:text-green-400 rounded-xl font-medium border border-green-200 dark:border-green-800">
                 {formStatus}
               </div>
             )}
             <form className="space-y-6" onSubmit={handleSubmit}>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-bold text-gray-700 mb-2">الاسم الكريم</label>
-                  <input type="text" required className="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all" placeholder="اكتب اسمك هنا" />
+                  <label className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">الاسم الكريم</label>
+                  <input type="text" required className="w-full p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all dark:text-white" placeholder="اكتب اسمك هنا" />
                 </div>
                 <div>
-                  <label className="block text-sm font-bold text-gray-700 mb-2">رقم الجوال</label>
-                  <input type="tel" required className="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all" placeholder="05xxxxxxxx" style={{ direction: 'ltr', textAlign: 'left' }} />
+                  <label className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">رقم الجوال</label>
+                  <input type="tel" required className="w-full p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all dark:text-white" placeholder="05xxxxxxxx" style={{ direction: 'ltr', textAlign: 'left' }} />
                 </div>
               </div>
               <div>
-                <label className="block text-sm font-bold text-gray-700 mb-2">نوع الخدمة</label>
-                <select className="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all">
+                <label className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">نوع الخدمة</label>
+                <select className="w-full p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all dark:text-white">
                   <option>تجديد الإقامة والتأشيرات</option>
                   <option>فحص طبي</option>
                   <option>تأسيس شركات</option>
@@ -52,10 +52,10 @@ export default function Contact() {
                 </select>
               </div>
               <div>
-                <label className="block text-sm font-bold text-gray-700 mb-2">رسالتك (اختياري)</label>
-                <textarea rows={4} className="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all resize-none" placeholder="تفاصيل الخدمة المطلوبة..."></textarea>
+                <label className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">رسالتك (اختياري)</label>
+                <textarea rows={4} className="w-full p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:outline-none focus:border-[#c9a227] focus:ring-1 focus:ring-[#c9a227] transition-all resize-none dark:text-white" placeholder="تفاصيل الخدمة المطلوبة..."></textarea>
               </div>
-              <button type="submit" className="w-full bg-[#1a2d5a] text-white py-4 rounded-xl font-bold text-lg hover:bg-[#111f42] transition-colors flex items-center justify-center gap-2">
+              <button type="submit" className="w-full bg-[#1a2d5a] dark:bg-[#c9a227] text-white py-4 rounded-xl font-bold text-lg hover:bg-[#111f42] dark:hover:bg-[#b08c20] transition-colors flex items-center justify-center gap-2">
                 إرسال الطلب
                 <Send size={20} className="rtl:rotate-180" />
               </button>
